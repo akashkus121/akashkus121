@@ -33,7 +33,7 @@
 
 ## 👋 About Me
 
-I’m a **Software Developer** with **1.5+ years of hands-on experience** architecting and building robust web applications and database-driven systems.
+I’m a **Software Developer** with **1.8+ years of hands-on experience** architecting and building robust web applications and database-driven systems.
 
 - 🚀 Passionate about building **high-throughput RESTful APIs**, **microservices**, and **clean SPAs**.
 - 🛠️ Deep focus on **performance optimization**, **asynchronous pipelines**, and **system reliability**.
